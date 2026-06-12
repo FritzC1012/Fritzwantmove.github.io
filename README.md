@@ -1,2 +1,2 @@
 # FritzC1012.github.io
-note some shit
+試試看怎麼用囉
